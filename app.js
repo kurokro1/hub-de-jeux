@@ -3,25 +3,25 @@ const FALLBACK_GAMES = [
     id: 'scam-line',
     title: 'Scam Line',
     project: 'Jeux group',
-    description: "Jeu de groupe web inspiré des appels douteux et de l'improvisation entre amis.",
+    description: 'Jeu de groupe avec appels vocaux en direct (relais TURN Cloudflare) et mini-jeux rapides comme la Bombe et la Patate chaude.',
     url: 'https://scam-line.la-soiree-du-ts-app.workers.dev',
     image: 'assets/scam-line.jpg',
-    badges: ['Multijoueur', 'Vocal'],
+    badges: ['Multijoueur', 'Vocal', 'Mini-jeux'],
     status: 'disponible'
   },
   {
-    id: 'soire-ts',
-    title: 'Soiré du TS',
+    id: 'la-soiree-du-ts',
+    title: 'La Soirée du TS',
     project: 'Soiré du TS',
-    description: 'Jeu vidéo multijoueur pensé pour les soirées entre amis sur le TS.',
+    description: '5 jeux de soirée (Une seule réponse, Deux réponses, Test de gentillesse, Thèmes anecdotes, Les Tier List) sur une banque unique de 320 questions mélangées.',
     url: 'https://la-soiree-du-ts.la-soiree-du-ts-app.workers.dev',
     image: 'assets/soire-ts.jpg',
-    badges: ['Multijoueur', 'Soirée'],
+    badges: ['Multijoueur', 'Soirée', '320 questions'],
     status: 'disponible'
   }
 ];
 
-const FILTERS = ['Tous', 'Multijoueur', 'Vocal', 'Soirée'];
+const FILTERS = ['Tous', 'Multijoueur', 'Vocal', 'Mini-jeux', 'Soirée'];
 
 let games = [];
 let activeFilter = 'Tous';
