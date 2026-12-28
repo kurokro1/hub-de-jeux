@@ -5,7 +5,7 @@
     "project": "Jeux group",
     "description": "Jeu de groupe avec appels vocaux en direct et mini-jeux rapides comme la Bombe et la Patate chaude.",
     "url": "https://scam-line.la-soiree-du-ts-app.workers.dev",
-    "image": "assets/scam-line.jpg",
+    "image": "assets/scam-line.png",
     "badges": ["Multijoueur", "Vocal", "Mini-jeux"],
     "status": "disponible",
     "players": "Groupe"
@@ -16,7 +16,7 @@
     "project": "Soiré du TS",
     "description": "5 jeux de soirée réunis sur 320 questions mélangées : Une seule réponse, Deux réponses, Test de gentillesse, Anecdotes et Tier List.",
     "url": "https://la-soiree-du-ts.la-soiree-du-ts-app.workers.dev",
-    "image": "assets/soire-ts.jpg",
+    "image": "assets/soire-ts.png",
     "badges": ["Multijoueur", "Soirée", "320 questions"],
     "status": "disponible",
     "players": "Multi"
