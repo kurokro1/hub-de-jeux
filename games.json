@@ -53,5 +53,27 @@
     "badges": ["Multijoueur", "Déduction", "14 rôles"],
     "status": "disponible",
     "players": "4-12"
+  },
+  {
+    "id": "gartic-phone",
+    "title": "Gartic Phone",
+    "project": "Jeu externe",
+    "description": "Le célèbre jeu du téléphone sans fil en ligne : écris une phrase, dessine-la et admire le résultat complètement détourné.",
+    "url": "https://garticphone.com/fr",
+    "image": "assets/gartic-phone.png",
+    "badges": ["Multijoueur", "Dessin", "Soirée"],
+    "status": "disponible",
+    "players": "4+"
+  },
+  {
+    "id": "make-it-meme",
+    "title": "Make It Meme",
+    "project": "Jeu externe",
+    "description": "Crée tes meilleurs memes sous chrono, vote pour les plus drôles entre amis et remporte la partie.",
+    "url": "https://makeitmeme.com/fr/",
+    "image": "assets/make-it-meme.png",
+    "badges": ["Multijoueur", "Humour", "Soirée"],
+    "status": "disponible",
+    "players": "3+"
   }
 ]
