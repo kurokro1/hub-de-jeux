@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hub de Jeux — Arcade perso</title>
+  <meta name="description" content="Portail centralisant tous mes petits jeux web créés avec Antigravity : Scam Line, Soiré du TS et plus encore." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="./" id="brand-link">
+        <span class="brand-mark" aria-hidden="true">HJ</span>
+        <span>
+          <span class="brand-name">Hub de Jeux</span>
+          <span class="brand-sub">Arcade &amp; projets Antigravity</span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <button class="btn btn-ghost" type="button" id="open-add-modal">
+          + Ajouter un jeu
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title">Tous mes jeux, au même endroit.</h1>
+          <p>
+            Chaque jeu reste hébergé sur son propre projet (Cloudflare Workers, Pages, Netlify ou autre).
+            Il suffit d'éditer <code>games.json</code> pour en ajouter un nouveau en 10 secondes.
+          </p>
+        </div>
+        <div class="stats-row" aria-label="Statistiques du hub">
+          <div class="stat-chip">
+            <span class="stat-value" id="stat-total">0</span>
+            <span class="stat-label">Jeux listés</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-value" id="stat-live">0</span>
+            <span class="stat-label">Liens actifs</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Filtres et recherche">
+        <div class="filters" id="filter-bar" role="tablist" aria-label="Filtrer par catégorie"></div>
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Rechercher un jeu..."
+            aria-label="Rechercher un jeu"
+          />
+        </div>
+      </section>
+
+      <section class="games-grid" id="games-grid" aria-live="polite"></section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Pour ajouter un lien ou changer une description : édite <code>games.json</code>.</span>
+      <span>Méthode 1 — Portail par liens isolés</span>
+    </footer>
+  </div>
+
+  <!-- Modal d'aide pour générer une entrée games.json -->
+  <div class="modal-backdrop" id="add-modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="add-modal-title">
+      <div class="modal-header">
+        <h2 id="add-modal-title">Générer une entrée pour games.json</h2>
+        <button class="icon-close" type="button" id="close-add-modal" aria-label="Fermer">×</button>
+      </div>
+      <form class="form-grid" id="add-game-form">
+        <div class="field">
+          <label for="game-title">Titre du jeu</label>
+          <input id="game-title" type="text" placeholder="Ex. Quiz du Vendredi" required />
+        </div>
+        <div class="field">
+          <label for="game-url">URL du jeu</label>
+          <input id="game-url" type="url" placeholder="https://mon-jeu.pages.dev" />
+        </div>
+        <div class="field">
+          <label for="game-desc">Courte description</label>
+          <textarea id="game-desc" rows="2" placeholder="Un jeu rapide à jouer entre amis..."></textarea>
+        </div>
+        <div class="field">
+          <label for="game-badges">Badges (séparés par des virgules)</label>
+          <input id="game-badges" type="text" value="Multijoueur, Rapide" />
+        </div>
+        <div class="field">
+          <label for="game-status">Statut</label>
+          <select id="game-status">
+            <option value="disponible">Disponible</option>
+            <option value="en-cours">En cours</option>
+          </select>
+        </div>
+      </form>
+      <pre class="snippet-box" id="json-preview"></pre>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="copy-snippet">Copier le JSON</button>
+        <button class="btn btn-primary" type="button" id="done-add-modal">Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

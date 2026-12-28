@@ -1,0 +1,24 @@
+[
+  {
+    "id": "scam-line",
+    "title": "Scam Line",
+    "project": "Jeux group",
+    "description": "Jeu de groupe web inspiré des appels douteux et de l'improvisation entre amis.",
+    "url": "https://scam-line.la-soiree-du-ts-app.workers.dev",
+    "image": "assets/scam-line.jpg",
+    "badges": ["Multijoueur", "Vocal"],
+    "status": "disponible",
+    "players": "Groupe"
+  },
+  {
+    "id": "soire-ts",
+    "title": "Soiré du TS",
+    "project": "Soiré du TS",
+    "description": "Jeu vidéo multijoueur pensé pour les soirées entre amis sur le TS.",
+    "url": "https://la-soiree-du-ts.la-soiree-du-ts-app.workers.dev",
+    "image": "assets/soire-ts.jpg",
+    "badges": ["Multijoueur", "Soirée"],
+    "status": "disponible",
+    "players": "Multi"
+  }
+]
