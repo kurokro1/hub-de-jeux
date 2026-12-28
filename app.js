@@ -42,6 +42,17 @@ const FALLBACK_GAMES = [
     badges: ['Multijoueur', 'Déduction', 'Soirée'],
     status: 'disponible',
     players: 'Groupe'
+  },
+  {
+    id: 'loup-garou',
+    title: 'Les Loups-Garous de Thiercelieux',
+    project: 'Loup-Garou',
+    description: '4 à 12 joueurs, 14 rôles : joue en ligne en temps réel avec salons privés, chat de débat et modes Solo vs IA ou Pass & Play.',
+    url: 'https://loup-garou-thiercelieux.la-soiree-du-ts-app.workers.dev/',
+    image: 'assets/loup-garou.png',
+    badges: ['Multijoueur', 'Déduction', '14 rôles'],
+    status: 'disponible',
+    players: '4-12'
   }
 ];
 
