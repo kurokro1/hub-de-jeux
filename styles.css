@@ -41,7 +41,7 @@ body {
 }
 
 .page {
-  width: min(1040px, 100%);
+  width: min(1140px, 100%);
   min-height: 100vh;
   margin: 0 auto;
   padding: 28px 20px 36px;

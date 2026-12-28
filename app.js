@@ -20,6 +20,17 @@ const FALLBACK_GAMES = [
     badges: ['Multijoueur', 'Soirée', '320 questions'],
     status: 'disponible',
     players: 'Multi'
+  },
+  {
+    id: 'limite-limite',
+    title: 'Limite Limite',
+    project: 'Jeu externe',
+    description: "Le classique jeu de cartes d'humour noir et d'associations décalées à jouer en ligne entre amis.",
+    url: 'https://limitelimiteenligne.com/',
+    image: 'assets/limite-limite.jpg',
+    badges: ['Multijoueur', 'Cartes', 'Soirée'],
+    status: 'disponible',
+    players: 'Groupe'
   }
 ];
 
