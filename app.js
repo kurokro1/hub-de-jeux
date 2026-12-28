@@ -31,6 +31,17 @@ const FALLBACK_GAMES = [
     badges: ['Multijoueur', 'Cartes', 'Soirée'],
     status: 'disponible',
     players: 'Groupe'
+  },
+  {
+    id: 'undercover',
+    title: 'Undercover',
+    project: 'Undercover',
+    description: "Dans l'ombre des mots, démasquez l'infiltré. Jeu de déduction multijoueur avec Civils, Undercover et Mr. White.",
+    url: 'https://undercover.la-soiree-du-ts-app.workers.dev',
+    image: 'assets/undercover.png',
+    badges: ['Multijoueur', 'Déduction', 'Soirée'],
+    status: 'disponible',
+    players: 'Groupe'
   }
 ];
 
