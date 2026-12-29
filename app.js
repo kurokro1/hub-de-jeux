@@ -75,6 +75,17 @@ const FALLBACK_GAMES = [
     badges: ['Multijoueur', 'Humour', 'Soirée'],
     status: 'disponible',
     players: '3+'
+  },
+  {
+    id: 'code-name',
+    title: 'Code Name — Édition TS',
+    project: 'Code Name',
+    description: "Affrontez-vous en deux équipes : donnez un indice et un chiffre pour faire deviner vos mots avant l'équipe adverse, sans tomber sur l'assassin.",
+    url: 'https://mots-en-code.dashing-taxi.workers.dev/',
+    image: 'assets/code-name.png',
+    badges: ['Multijoueur', 'Équipes', 'Déduction'],
+    status: 'disponible',
+    players: '4+'
   }
 ];
 
