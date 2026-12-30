@@ -86,6 +86,17 @@ const FALLBACK_GAMES = [
     badges: ['Multijoueur', 'Équipes', 'Déduction'],
     status: 'disponible',
     players: '4+'
+  },
+  {
+    id: 'longueur-donde',
+    title: "Longueur d'Onde",
+    project: "Longueur d'Onde",
+    description: "Donne un indice entre deux extrêmes et aide ton équipe à placer l'aiguille sur la bonne cible pour marquer un maximum de points.",
+    url: 'https://longueur-donde.la-soiree-du-ts-app.workers.dev/',
+    image: 'assets/longueur-donde.png',
+    badges: ['Multijoueur', 'Équipes', 'Soirée'],
+    status: 'disponible',
+    players: '2+'
   }
 ];
 
